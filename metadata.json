@@ -1,0 +1,6 @@
+{
+  "name": "Two Days Knockout Football Tournament 2026",
+  "description": "Official landing page for Two Days Knockout Football Tournament 2026 on 15th & 16th August 2026 at Haritaki Bagan Lane. No Entry Fees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

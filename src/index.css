@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-display {
+    font-family: 'Teko', sans-serif;
+  }
+  .font-heading {
+    font-family: 'Outfit', sans-serif;
+  }
+  .font-body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+}
+
+/* Custom sports & stadium radial glow effects for Vibrant Palette */
+.vibrant-radial-glow {
+  background-image: radial-gradient(circle at 50% 50%, rgba(34, 197, 94, 0.25) 0%, transparent 70%);
+}
+
+.stadium-glow {
+  background: radial-gradient(ellipse at top, rgba(34, 197, 94, 0.3) 0%, rgba(2, 6, 23, 0.95) 70%);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #fef08a 0%, #facc15 50%, #eab308 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.vibrant-green-text {
+  color: #22c55e;
+}
+
+.vibrant-badge-skew {
+  transform: skewX(-10deg);
+}
+
+.vibrant-pill-rotate {
+  transform: rotate(3deg);
+}
+
+.vibrant-card {
+  background-color: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.2s ease-in-out;
+}
+
+.vibrant-card:hover {
+  border-color: rgba(34, 197, 94, 0.5);
+  box-shadow: 0 10px 25px -5px rgba(34, 197, 94, 0.15);
+}
+
+.vibrant-banner-grad {
+  background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 25px rgba(250, 204, 21, 0.3);
+}
+
+.whatsapp-btn-glow {
+  box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+}
+
+/* Custom pulse for active status */
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.85; transform: scale(1.02); }
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 3s infinite ease-in-out;
+}
+
+
